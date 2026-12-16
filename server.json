@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rosenadvertising/moneypenny-mcp",
+  "title": "Moneypenny",
+  "description": "Read UK answering-service messages and live chats and summarize intake by source.",
+  "repository": {
+    "url": "https://github.com/RosenAdvertising/moneypenny-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "moneypenny-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MONEYPENNY_USERNAME",
+          "description": "UK billing account username from Moneypenny.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "MONEYPENNY_PASSWORD",
+          "description": "Password for that UK account.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "MONEYPENNY_MCP_TRANSPORT",
+          "description": "Choose stdio or streamable-http.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "stdio"
+        },
+        {
+          "name": "MONEYPENNY_MCP_HOST",
+          "description": "HTTP bind address.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "127.0.0.1"
+        },
+        {
+          "name": "PORT",
+          "description": "HTTP port.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "8080"
+        },
+        {
+          "name": "MONEYPENNY_MCP_ALLOWED_HOSTS",
+          "description": "Comma-separated allowed Host values. Required off loopback.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "MONEYPENNY_MCP_ALLOWED_ORIGINS",
+          "description": "Comma-separated browser origins for non-loopback HTTP.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

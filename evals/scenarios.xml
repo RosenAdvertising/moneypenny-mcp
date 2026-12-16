@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>With a one-row cap, how many telephone messages match before the local limit is applied?</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Who handled call 4471902? Return the employee label only.</question>
+    <answer>Example Employee 1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which call ID contains the word contract in the message?</question>
+    <answer>4471902</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What action was recorded for the call assigned to Example Employee 1?</question>
+    <answer>Email</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which call ID was handled by SMS?</question>
+    <answer>4471957</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many chats were returned from July 12 through July 13, 2026?</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tag appears on the chat mentioning a lease?</question>
+    <answer>property</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which campaign medium appears on the Google-attributed chat?</question>
+    <answer>CPC</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the entry URL for the chat matching caller-1@example.com?</question>
+    <answer>https://law.example/</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many intake records do the telephone and chat arrays contain together?</question>
+    <answer>4</answer>
+  </qa_pair>
+</evaluation>
